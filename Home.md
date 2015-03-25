@@ -1,6 +1,6 @@
 1. use config file which is below
 2. remove 'peers.dat'
-3. get client from: http://noble.ilikebtc.com/diamond-qt-2015032501.zip
+3. get client from: http://noble.ilikebtc.com/diamond-qt-2015032502.zip
 4. start client, see if it connects etc.
 5. to start mining go to console and type 'setgenerate true 1' (1 means number of cores to mine with CPU. you can use higher number)
 
